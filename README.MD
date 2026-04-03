@@ -35,4 +35,4 @@ Simple Calendar provides a clean and focused monthly view designed for quick rea
 
 **Screenshots**
 
-<p align="center"> <img src="screenshots/example.png" width="45%" /> <img src="screenshots/settings.png" width="45%" /> </p>
+<p align="center"> <img src="screenshots/example.png?v=2" width="45%" /> <img src="screenshots/settings.png" width="45%" /> </p>
