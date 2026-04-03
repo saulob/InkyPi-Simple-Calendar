@@ -12,6 +12,14 @@ inkypi plugin install simple_calendar https://github.com/saulob/InkyPi-Simple-Ca
 
 This plugin is an extension for the [InkyPi](https://github.com/fatihak/InkyPi) e-paper display frame and includes the following features:
 
+## Motivation
+
+I wanted a simpler calendar option for InkyPi
+
+The existing calendar plugin is great for full calendar integrations and event-based views, but it requires calendar URLs and more setup
+
+Simple Calendar was created for users who just want a clean and readable monthly calendar on screen, with no external services and minimal configuration
+
 **Features**
 
 - Large and clear current day highlight
